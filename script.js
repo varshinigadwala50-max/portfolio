@@ -332,3 +332,8 @@ document.addEventListener("DOMContentLoaded", function () {
     console.log("Portfolio JavaScript loaded successfully!");
 
 });
+
+
+// git add .
+//git commit -m "Add interactive animations and features to portfolio"
+//git push 
